@@ -1,0 +1,1 @@
+(()=>{const button=document.querySelector('#dailyReadings');if(!button)return;button.addEventListener('click',()=>{const destination='https://<scrubbed-url-domain>.'+'usccb.org/daily-bible-reading';window.location.assign(destination)})})();
